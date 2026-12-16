@@ -31,3 +31,4 @@
     edit.extend_word_right()
     sleep(100ms)
     user.homophones_show_selection()
+phones last: user.homophones_insert_last()
