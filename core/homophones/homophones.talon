@@ -1,14 +1,15 @@
+
+(phones [pick] | (choose | pick | show) (phones | phone | fun)) that: 
+    user.homophones_show_auto()
+
+(phones [pick] | (choose | pick | show) (phones | phone | fun)) (force | [show] menu): 
+    user.homophones_force_show_selection()
+
 (phones [pick] | (choose | pick) (phones | phone | fun)) <user.homophones_canonical>: 
     user.homophones_show(homophones_canonical)
 
-(phones [pick] | (choose | pick) (phones | phone | fun)) that: 
-    user.homophones_show_auto()
-
 (phones [pick] | (choose | pick) (phones | phone | fun)) force <user.homophones_canonical>:
     user.homophones_force_show(homophones_canonical)
-    
-(phones [pick] | (choose | pick) (phones | phone | fun)) force: 
-    user.homophones_force_show_selection()
 
 (phones [pick] | (choose | pick) (phones | phone | fun)) hide: 
     user.homophones_hide()
