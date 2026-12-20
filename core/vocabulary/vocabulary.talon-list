@@ -19,7 +19,6 @@ clj
 cljs
 lisp
 repl
-tbsh
 osx
 gtd
 tmem
@@ -68,6 +67,7 @@ Rangos: "Rango's"
 raycast
 raycasts: "raycast's"
 api
+
 gaze
 config
 deps
@@ -196,4 +196,4 @@ ido: eido
 
 crone: Chrome
 
-dehaze  
+dehaze

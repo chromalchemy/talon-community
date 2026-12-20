@@ -82,7 +82,7 @@ go [to] folder: key(cmd-shift-g)
 # is shadowed by copy address
 # copy [relative | user] path: key(alt-cmd-c)
 
-copy full [file] path | copy [file] path full:
+copy full [file] path | copy [file] path full | file copy path | copy file path:
     key("shift-ctrl-alt-cmd-f")
 
 ## ++++++++++++++++++++++++++ filename .
