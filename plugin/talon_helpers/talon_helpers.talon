@@ -13,11 +13,17 @@
 
 # the debug window is only available in the talon beta
 talon open debug | talon open command editor: gui.show_command_editor()
+
 talon open log: menu.open_log()
+
 talon open rebel: menu.open_repl()
+
 talon home: menu.open_talon_home()
+
 talon copy context pie: user.talon_add_context_clipboard_python()
+
 talon copy context: user.talon_add_context_clipboard()
+
 talon copy name:
     name = app.name()
     clip.set_text(name)
@@ -91,12 +97,17 @@ talon copy name:
     user.talon_action_find("{user.talon_actions}")
 
 ^(talon | tellin | tell in | tallin | talent) [voice] debug list {user.talon_lists}$: user.talon_debug_list(talon_lists)
+
 ^(talon | tellin | tell in | tallin | talent) [voice] copy list {user.talon_lists}$: user.talon_copy_list(talon_lists)
 
 ^(talon | tellin | tell in | tallin | talent) [voice] debug tags$: user.talon_debug_tags()
+
 ^(talon | tellin | tell in | tallin | talent) [voice] debug modes$: user.talon_debug_modes()
+
 ^(talon | tellin | tell in | tallin | talent) [voice] debug scope {user.talon_scopes}$: user.talon_debug_scope(talon_scopes)
+
 ^(talon | tellin | tell in | tallin | talent) [voice] debug setting {user.talon_settings}$: user.talon_debug_setting(talon_settings)
+
 ^(talon | tellin | tell in | tallin | talent) [voice] debug all settings$: user.talon_debug_all_settings()
 
 ## ++++++++++++++++++++++++ debug active app .
